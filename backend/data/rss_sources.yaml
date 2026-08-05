@@ -1,0 +1,15 @@
+# Real, publicly-available RSS feeds polled by the NLP pillar.
+# Verified reachable (HTTP 200) as of project build time. If a feed goes
+# stale/unreachable, comment it out rather than deleting it - the ingest
+# loop already tolerates individual feed failures without crashing.
+sources:
+  - name: "Supply Chain Dive"
+    url: "https://www.supplychaindive.com/feeds/news/"
+  - name: "gCaptain"
+    url: "https://gcaptain.com/feed/"
+  - name: "The Loadstar"
+    url: "https://theloadstar.com/feed/"
+  - name: "Manufacturing Dive"
+    url: "https://www.manufacturingdive.com/feeds/news/"
+  - name: "Port Technology International"
+    url: "https://www.porttechnology.org/feed/"

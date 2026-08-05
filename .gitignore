@@ -1,0 +1,26 @@
+# Env files (never commit real secrets)
+.env
+.env.local
+backend/.env
+
+# Backend
+backend/.venv/
+backend/**/__pycache__/
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/.ruff_cache/
+backend/data/signalone.db
+backend/data/synthetic_supply_chain.csv
+backend/*.pt
+backend/*.egg-info/
+*.pyc
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+frontend/.env.local
+
+# OS
+.DS_Store
+Thumbs.db
