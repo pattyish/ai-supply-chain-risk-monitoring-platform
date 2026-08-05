@@ -1,6 +1,6 @@
-# SignalOne
+# SupplyGuard
 
-A demo-grade, unified supply chain risk intelligence platform. Five AI capabilities
+A unified supply chain risk intelligence platform. Five AI capabilities
 (computer vision, NLP risk extraction, forecasting, real-time event infrastructure, and
 an agentic RAG assistant) all write into **one unified event schema** (`RiskEvent`), one
 database table, one API, and one live dashboard - see [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)
